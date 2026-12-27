@@ -1,0 +1,9 @@
+node_modules/
+app/node_modules/
+app/dist/
+.DS_Store
+*.log
+
+# Keep local private trip markdown docs out of the public repo
+義大利蜜月旅行_*.md
+
